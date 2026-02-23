@@ -1,0 +1,14 @@
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\bin\Debug\net10.0\vacunacion.exe
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\bin\Debug\net10.0\vacunacion.deps.json
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\bin\Debug\net10.0\vacunacion.runtimeconfig.json
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\bin\Debug\net10.0\vacunacion.dll
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\bin\Debug\net10.0\vacunacion.pdb
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\vacunacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\vacunacion.AssemblyInfoInputs.cache
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\vacunacion.AssemblyInfo.cs
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\vacunacion.csproj.CoreCompileInputs.cache
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\vacunacion.dll
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\refint\vacunacion.dll
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\vacunacion.pdb
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\vacunacion.genruntimeconfig.cache
+C:\Users\DELL 5\OneDrive\Desktop\ProyectoVacunacion\vacunacion\obj\Debug\net10.0\ref\vacunacion.dll
